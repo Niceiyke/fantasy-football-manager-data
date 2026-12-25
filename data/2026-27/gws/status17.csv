@@ -10,7 +10,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 9,a,,100,100
 10,a,,100,100
 11,a,,100,100
-12,i,Thigh injury - Expected back 27 Dec,0,0
+12,i,Thigh injury - Expected back 30 Dec,0,0
 13,a,,100,100
 14,a,,,
 15,a,,,
@@ -73,11 +73,11 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 62,a,,,
 63,a,,100,100
 64,a,,,
-65,i,Thigh injury - Unknown return date,0,0
+65,a,,0,100
 66,a,,100,100
 67,a,,,
 68,a,,,
-69,d,Head injury - 75% chance of playing,100,75
+69,a,,100,100
 70,a,,100,100
 71,a,,,
 72,a,,100,100
@@ -96,7 +96,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 615,a,,,
 82,s,Suspended until 30 Dec,,0
 83,a,,,
-84,i,Knee injury - Expected back 26 Dec,0,0
+84,i,Knee injury - Unknown return date,0,0
 85,a,,100,100
 86,a,,,
 87,a,,100,100
@@ -116,7 +116,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 103,a,,100,100
 105,a,,,
 106,a,,100,100
-107,i,Foot injury - Expected back 26 Dec,0,0
+107,d,Foot injury - 75% chance of playing,0,75
 108,i,Hamstring injury - Unknown return date,0,0
 565,a,,,
 620,a,,,
@@ -211,7 +211,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 180,i,Knee injury - Unknown return date,0,0
 181,u,Has joined Academico de Viseu on loan for the rest of the season,0,0
 182,a,,100,100
-183,a,,100,100
+183,d,Shoulder injury - 75% chance of playing,100,75
 184,a,,,
 185,a,,,
 186,a,,100,100
@@ -238,8 +238,8 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 198,a,,100,100
 199,a,,,
 202,a,,,
-203,d,Illness - 75% chance of playing,,75
-204,d,Knee injury - 25% chance of playing,25,25
+203,a,,,100
+204,d,Knee injury - 50% chance of playing,25,50
 205,u,Has joined FC Cologne on loan for the rest of the season,0,0
 206,i,Knee injury - Unknown return date,0,0
 207,a,,100,100
@@ -256,8 +256,8 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 219,u,has joined  Kasimpasa on loan for the rest of the seaon.,0,0
 220,u,Has joined Bristol City on loan for the rest of the season,0,0
 221,a,,,
-222,a,,100,100
-223,d,Thigh injury - 75% chance of playing,100,75
+222,d,Ankle injury - 75% chance of playing,100,75
+223,i,Hamstring injury - Unknown return date,100,0
 224,a,,100,100
 225,u,has returned to Getafe CF,0,0
 241,a,,,
@@ -266,7 +266,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 588,a,,100,100
 595,a,,,
 633,i,Hamstring injury - Expected back 6 Jan,0,0
-643,d,Leg injury - 75% chance of playing,100,75
+643,i,Calf injury - Unknown return date,100,0
 644,i,Ankle injury - Expected back 2 Jan,0,0
 647,a,,,
 686,a,,,
@@ -306,7 +306,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 257,a,,100,100
 258,a,,,
 261,a,,,
-262,d,Hip injury - 75% chance of playing,75,75
+262,a,,75,100
 263,a,,,
 264,i,Groin injury - Expected back 16 Jan,0,0
 265,a,,,
@@ -321,7 +321,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 580,s,Suspended until 30 Dec,,0
 610,u,has joined  Real Salt Lake on loan for the rest of the seaon.,0,0
 626,a,,,
-635,d,Muscular injury - 75% chance of playing,75,75
+635,a,,75,100
 636,a,,,
 650,a,,100,100
 674,a,,,
@@ -334,9 +334,9 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 277,a,,,
 278,a,,100,100
 279,a,,100,100
-280,a,,100,100
+280,i,Concussion - Expected back 29 Dec,100,0
 281,u,Has joined Genoa permanently,0,0
-282,i,Calf injury - Expected back 26 Dec,0,0
+282,d,Calf injury - 50% chance of playing,0,50
 283,u,Has joined Newport County on loan until January,0,0
 284,a,,,
 285,a,,100,100
@@ -376,7 +376,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 302,a,,,
 303,a,,,
 304,a,,,
-305,d,Illness - 75% chance of playing,100,75
+305,a,,100,100
 306,a,,,
 307,u,Has joined Stoke City on loan for the rest of the season,0,0
 308,i,Knee injury - Unknown return date,0,0
@@ -389,7 +389,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 315,a,,100,100
 316,a,,100,100
 317,u,Has joined Stoke City permanently,0,0
-318,d,Illness - 75% chance of playing,100,75
+318,a,,100,100
 319,u,Has joined Derby County on loan for the rest of the season,0,0
 320,a,,,
 321,a,,,
@@ -410,12 +410,12 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 327,a,,,
 329,a,,100,100
 330,a,,100,100
-331,a,,75,100
+331,d,Groin injury - 50% chance of playing,75,50
 332,a,,75,100
 333,u,Has joined Hamburg SV on loan for the rest of the season,0,0
 334,a,,,
-335,a,,100,100
-336,i,Thigh injury - Expected back 1 Jan,0,0
+335,d,Knock - 50% chance of playing,100,50
+336,d,Thigh injury - 50% chance of playing,0,50
 337,i,Foot injury - Unknown return date,0,0
 338,s,Suspended until 29 Dec,,0
 339,a,,,
@@ -435,7 +435,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 625,a,,,
 629,a,,,
 641,a,,,
-648,a,,100,100
+648,d,Groin injury - 75% chance of playing,100,75
 350,a,,,
 351,a,,,
 352,a,,,
@@ -449,7 +449,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 360,i,Knee injury - Unknown return date,0,0
 361,a,,,
 362,a,,100,100
-363,i,Knee injury - Expected back 30 Dec,0,0
+363,d,Knee injury - 50% chance of playing,0,50
 364,a,,,
 365,u,Has joined St Mirren on loan for the rest of the season,0,0
 366,a,,100,100
@@ -549,8 +549,8 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 444,i,Hamstring injury - Unknown return date,0,0
 445,a,,,
 446,a,,100,100
-447,d,Back injury - 75% chance of playing,,75
-448,d,Ankle injury - 75% chance of playing,100,75
+447,a,,,100
+448,d,Ankle injury - 50% chance of playing,100,50
 449,a,,100,100
 450,i,Hamstring injury - Unknown return date,0,0
 451,u,Has joined FC Kaiserslautern on loan for the rest of the season,0,0
@@ -598,8 +598,8 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 483,a,,100,100
 484,u,Has joined AC Milan on loan for the rest of the season,0,0
 485,u,Has joined Lille on loan for the rest of the season,0,0
-486,i,Hamstring injury - Expected back 2 Jan,0,0
-487,i,Muscular injury - Expected back 30 Dec,0,0
+486,d,Hamstring injury - 75% chance of playing,0,75
+487,d,Muscular injury - 75% chance of playing,0,75
 488,a,,100,100
 489,a,,100,100
 490,i,Hamstring injury - Expected back 5 Jan,0,0
@@ -610,7 +610,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 590,a,,,
 679,a,,,
 112,a,,100,100
-147,i,Calf injury - Unknown return date,0,0
+147,i,Calf injury - Expected back 6 Jan,0,0
 401,a,,100,100
 403,i,Hamstring injury - Unknown return date,0,0
 455,a,,100,100
@@ -648,7 +648,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 527,u,not included in squad.,0,0
 528,u,Has joined Leyton Orient permanently,0,0
 578,i,Ankle injury - Unknown return date,0,0
-601,i,Fatigue - Expected back 26 Dec,0,0
+601,a,,0,100
 671,a,,,
 501,a,,100,100
 529,a,,,
@@ -674,7 +674,7 @@ id,status,news,chance_of_playing_this_round,chance_of_playing_next_round
 549,i,Hamstring injury - Expected back 16 Jan,0,0
 550,a,,,
 551,a,,,
-552,d,Hamstring injury - 75% chance of playing,100,75
+552,i,Unspecified injury - Unknown return date,100,0
 553,d,Hamstring injury - 75% chance of playing,75,75
 612,a,,100,100
 613,a,,,
